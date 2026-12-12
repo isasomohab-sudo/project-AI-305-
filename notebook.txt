@@ -1,0 +1,5 @@
+-r requirements.txt
+matplotlib==3.10.8
+seaborn
+jupyterlab
+kagglehub
