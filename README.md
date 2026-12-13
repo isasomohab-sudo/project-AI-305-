@@ -4,32 +4,24 @@ Open Untitled-5.ipynb to review the saved outputs. Keep it beside app.py, smoke.
 
 ## Reproduce the experiment
 
-Use Python 3.12 in a fresh environment.
-Windows (PowerShell):
+Use Python 3.12 in a fresh environment. From this folder run:
 
 ```sh
-py -3.12 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r notebook.txt
-jupyter lab Untitled-5.ipynb
-```
-
-Git Bash:
-
-```sh
-py -3.12 -m venv .venv
-source .venv/Scripts/activate
+python -m venv .venv
+. .venv/bin/activate
 python -m pip install -r notebook.txt
 jupyter lab Untitled-5.ipynb
 ```
 
 Select Restart Kernel and Run All Cells. The bundled CSV files allow offline training once packages are installed. KaggleHub is only used if the cleaned file is absent. The grids are deliberately small. Fitting all 15 searches can take several minutes.
 
+
+
 ## Try the API
 
 Run sh docker-test.sh with Docker running and port 5001 available. This builds and tests the container, prints and saves the logs, then removes the test container.
 
-For a local session, run:
+For a persistent session run:
 
 ```sh
 docker build -t ai305-cars .
